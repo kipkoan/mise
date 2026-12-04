@@ -68,6 +68,11 @@ alias secretCli="java -jar $HOME/bin/secrets-cli/secret-service-cli-0.0.407.jar"
 
 alias v="codium"
 
+# Morning routine: update mise and brew, log in to AWS SSO, then update omz.
+# omz update must stay last: when it pulls changes it runs `exec zsh`, which
+# would kill any commands after it.
+alias daily-setup='mise self-update; bup; aws sso login; omz update'
+
 # gcu() ("git clean up") 
 gcu() {
   git for-each-ref --merged HEAD --format='%(refname:short)' refs/heads/ |
