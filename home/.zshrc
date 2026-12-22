@@ -58,9 +58,6 @@ fi
 
 export LESS='-XFR'
 
-eval "$(/opt/homebrew/bin/rv shell init zsh)"
-eval "$(/opt/homebrew/bin/rv shell completions zsh)"
-
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
