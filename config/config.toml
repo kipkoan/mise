@@ -2,7 +2,7 @@
 auto = true
 
 [settings]
-idiomatic_version_file_enable_tools = ["terraform", "python", "ruby"]
+idiomatic_version_file_enable_tools = ["opentofu", "python", "ruby", "node"]
 
 [bootstrap.services.mise-history]
 builtin = "history-watch"
@@ -13,7 +13,7 @@ node = "latest"
 opentofu = "latest"
 python = "latest"
 ruby = "latest"
-terraform = "latest"
+postgres = "latest"
 
 [env]
 KUBECONFIG = "{{ config_root }}/.kubeconfig.yaml"
